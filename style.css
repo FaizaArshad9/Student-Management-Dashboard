@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 10px;
+}
+
+.clock-box, .counter-box {
+  margin-top: 30px;
+  padding: 15px;
+  background: #334155;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#clock {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+#studentCount {
+  font-size: 28px;
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Form */
+.form-section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.form-section input {
+  width: 30%;
+  padding: 10px;
+  margin: 5px;
+}
+
+.form-section button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Student list */
+.student-list {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.student-card {
+  background: #e2e8f0;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .form-section input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
